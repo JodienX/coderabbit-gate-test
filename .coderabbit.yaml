@@ -1,0 +1,11 @@
+language: en-US
+reviews:
+  fail_commit_status: true
+  auto_approvals:
+    enabled: true
+    allow_author_approval: false
+  pre_merge_checks:
+    custom_checks:
+      - name: "Marker file required"
+        mode: error
+        instructions: "Fail this check if a file named MARKER.md does not exist in the repository root on the pull request head branch. Pass this check only if MARKER.md exists in the repository root. Do not treat a mention of MARKER.md in another file as satisfying this requirement."
